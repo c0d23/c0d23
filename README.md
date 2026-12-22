@@ -8,6 +8,7 @@ I build software around real operational problems, from mapping business rules a
 
 | Project | Focus |
 | :--- | :--- |
+| [Industrial Forecasting & Feasibility](https://github.com/c0d23/industrial-feasibility-case-study) | Professional manufacturing decision-support case study: deterministic scenario modeling, cost and cash-flow analysis, executive reporting. |
 | [Secure CRM Lab](https://github.com/c0d23/secure-crm-lab) | Local multi-tenant CRM lab for authentication, authorization, session management and reproducible security tests. 20 SQLite integration tests passed; PostgreSQL validation is in progress. |
 
 ### Technical interests
