@@ -9,8 +9,6 @@ I build software around real operational problems, from mapping business rules a
 | Project | Focus |
 | :--- | :--- |
 | [Secure CRM Lab](https://github.com/c0d23/secure-crm-lab) | Local multi-tenant CRM lab for authentication, authorization, session management and reproducible security tests. 20 SQLite integration tests passed; PostgreSQL validation is in progress. |
-| [Construindo com IA](https://github.com/c0d23/construindo-com-ia) | Engineering notebook documenting multi-machine development, AI-assisted workflows and experiments with synthetic data. |
-| [Matrizes Esparsas](https://github.com/c0d23/matrizes_esparsas) | Academic project exploring sparse matrix data structures. |
 
 ### Technical interests
 
